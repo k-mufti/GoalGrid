@@ -1,0 +1,15 @@
+{
+  "name": "goalgrid",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only goal tracking app with calendar and rewards",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npx vite --host",
+    "postinstall": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
