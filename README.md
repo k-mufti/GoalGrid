@@ -4,6 +4,7 @@ A fully local, offline-first personal productivity system. Track goals, plan you
 
 ---
 
+
 ## Quick Start
 
 ```bash
